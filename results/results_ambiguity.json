@@ -1,0 +1,686 @@
+{
+ "per_question": [
+  {
+   "qid": "Q1",
+   "question": "Revenue by region",
+   "candidates": 18,
+   "distinct_answers": 18,
+   "eie_raw": 4.169925001442312,
+   "eie_raw_definitional": 4.169925001442312,
+   "eie_raw_structural": -0.0,
+   "eie_catalog": 1.584962500721156,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.04696158542312389,
+    0.9530384145768761
+   ],
+   "raw_expert": [
+    0.512,
+    0.488
+   ],
+   "cat_literal": [
+    0.641025641025641,
+    0.358974358974359
+   ],
+   "cat_expert": [
+    0.8,
+    0.2
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q2",
+   "question": "Revenue by product category",
+   "candidates": 18,
+   "distinct_answers": 18,
+   "eie_raw": 4.169925001442312,
+   "eie_raw_definitional": 4.169925001442312,
+   "eie_raw_structural": -0.0,
+   "eie_catalog": 0.9182958340544896,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.04696158542312389,
+    0.9530384145768761
+   ],
+   "raw_expert": [
+    0.512,
+    0.488
+   ],
+   "cat_literal": [
+    0.641025641025641,
+    0.0
+   ],
+   "cat_expert": [
+    0.8,
+    0.0
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q3",
+   "question": "Revenue by month",
+   "candidates": 18,
+   "distinct_answers": 18,
+   "eie_raw": 4.169925001442312,
+   "eie_raw_definitional": 4.169925001442312,
+   "eie_raw_structural": -0.0,
+   "eie_catalog": 1.584962500721156,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.04696158542312389,
+    0.9530384145768761
+   ],
+   "raw_expert": [
+    0.512,
+    0.488
+   ],
+   "cat_literal": [
+    0.641025641025641,
+    0.358974358974359
+   ],
+   "cat_expert": [
+    0.8,
+    0.2
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q4",
+   "question": "Average order value by region",
+   "candidates": 36,
+   "distinct_answers": 24,
+   "eie_raw": 4.503258334775645,
+   "eie_raw_definitional": 4.169925001442312,
+   "eie_raw_structural": 1.0,
+   "eie_catalog": 1.584962500721156,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.013417595835178254,
+    0.9865824041648218
+   ],
+   "raw_expert": [
+    0.4096,
+    0.5904
+   ],
+   "cat_literal": [
+    0.641025641025641,
+    0.358974358974359
+   ],
+   "cat_expert": [
+    0.8,
+    0.2
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q5",
+   "question": "Orders by product category",
+   "candidates": 12,
+   "distinct_answers": 12,
+   "eie_raw": 3.584962500721156,
+   "eie_raw_definitional": 2.584962500721156,
+   "eie_raw_structural": 1.0,
+   "eie_catalog": -0.0,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.05232862375719519,
+    0.9476713762428047
+   ],
+   "raw_expert": [
+    0.512,
+    0.488
+   ],
+   "cat_literal": [
+    1.0,
+    0.0
+   ],
+   "cat_expert": [
+    1.0,
+    0.0
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q6",
+   "question": "Refunds by product category",
+   "candidates": 8,
+   "distinct_answers": 6,
+   "eie_raw": 2.5,
+   "eie_raw_definitional": 2.0,
+   "eie_raw_structural": 1.0,
+   "eie_catalog": -0.0,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.1457725947521866,
+    0.8542274052478135
+   ],
+   "raw_expert": [
+    0.512,
+    0.488
+   ],
+   "cat_literal": [
+    1.0,
+    0.0
+   ],
+   "cat_expert": [
+    1.0,
+    0.0
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q7",
+   "question": "Refund rate by product category",
+   "candidates": 18,
+   "distinct_answers": 16,
+   "eie_raw": 3.905764584655453,
+   "eie_raw_definitional": 3.169925001442312,
+   "eie_raw_structural": 1.0,
+   "eie_catalog": 0.9182958340544896,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.018784634169249557,
+    0.9812153658307504
+   ],
+   "raw_expert": [
+    0.512,
+    0.488
+   ],
+   "cat_literal": [
+    0.641025641025641,
+    0.0
+   ],
+   "cat_expert": [
+    0.8,
+    0.0
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q8",
+   "question": "Active customers by region (last 30 days of 2025)",
+   "candidates": 36,
+   "distinct_answers": 24,
+   "eie_raw": 4.377443751081734,
+   "eie_raw_definitional": 3.377443751081734,
+   "eie_raw_structural": 1.0,
+   "eie_catalog": 1.0,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.013417595835178254,
+    0.9865824041648218
+   ],
+   "raw_expert": [
+    0.4096,
+    0.5904
+   ],
+   "cat_literal": [
+    0.7142857142857143,
+    0.28571428571428575
+   ],
+   "cat_expert": [
+    0.8,
+    0.2
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q9",
+   "question": "Sessions per buyer by region",
+   "candidates": 12,
+   "distinct_answers": 10,
+   "eie_raw": 3.188721875540867,
+   "eie_raw_definitional": 1.584962500721156,
+   "eie_raw_structural": 2.0,
+   "eie_catalog": -0.0,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.020931449502878077,
+    0.9790685504971219
+   ],
+   "raw_expert": [
+    0.512,
+    0.488
+   ],
+   "cat_literal": [
+    1.0,
+    0.0
+   ],
+   "cat_expert": [
+    1.0,
+    0.0
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q10",
+   "question": "Revenue from campaign-reached customers by region",
+   "candidates": 18,
+   "distinct_answers": 18,
+   "eie_raw": 4.169925001442312,
+   "eie_raw_definitional": 3.169925001442312,
+   "eie_raw_structural": 1.0,
+   "eie_catalog": 1.584962500721156,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.018784634169249557,
+    0.9812153658307504
+   ],
+   "raw_expert": [
+    0.512,
+    0.488
+   ],
+   "cat_literal": [
+    0.641025641025641,
+    0.358974358974359
+   ],
+   "cat_expert": [
+    0.8,
+    0.2
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q11",
+   "question": "Return rate by region",
+   "candidates": 9,
+   "distinct_answers": 8,
+   "eie_raw": 2.94770277922009,
+   "eie_raw_definitional": 2.94770277922009,
+   "eie_raw_structural": -0.0,
+   "eie_catalog": -0.0,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.02629848783694938,
+    0.9737015121630506
+   ],
+   "raw_expert": [
+    0.64,
+    0.36000000000000004
+   ],
+   "cat_literal": [
+    1.0,
+    0.0
+   ],
+   "cat_expert": [
+    1.0,
+    0.0
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q12",
+   "question": "Units sold by product category",
+   "candidates": 12,
+   "distinct_answers": 12,
+   "eie_raw": 3.584962500721156,
+   "eie_raw_definitional": 3.584962500721156,
+   "eie_raw_structural": -0.0,
+   "eie_catalog": -0.0,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.05232862375719519,
+    0.9476713762428047
+   ],
+   "raw_expert": [
+    0.512,
+    0.488
+   ],
+   "cat_literal": [
+    1.0,
+    0.0
+   ],
+   "cat_expert": [
+    1.0,
+    0.0
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q13",
+   "question": "New customers by month",
+   "candidates": 8,
+   "distinct_answers": 3,
+   "eie_raw": 1.5,
+   "eie_raw_definitional": 1.5,
+   "eie_raw_structural": -0.0,
+   "eie_catalog": -0.0,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.7142857142857142,
+    0.2857142857142857
+   ],
+   "raw_expert": [
+    0.7999999999999999,
+    0.19999999999999998
+   ],
+   "cat_literal": [
+    1.0,
+    0.0
+   ],
+   "cat_expert": [
+    1.0,
+    0.0
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q14",
+   "question": "Shipping fees by product category",
+   "candidates": 12,
+   "distinct_answers": 12,
+   "eie_raw": 3.584962500721156,
+   "eie_raw_definitional": 3.584962500721156,
+   "eie_raw_structural": 1.0,
+   "eie_catalog": -0.0,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.0,
+    1.0
+   ],
+   "raw_expert": [
+    0.0,
+    1.0
+   ],
+   "cat_literal": [
+    1.0,
+    0.0
+   ],
+   "cat_expert": [
+    1.0,
+    0.0
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q15",
+   "question": "Revenue per customer by region",
+   "candidates": 18,
+   "distinct_answers": 18,
+   "eie_raw": 4.169925001442312,
+   "eie_raw_definitional": 4.169925001442312,
+   "eie_raw_structural": -0.0,
+   "eie_catalog": 1.584962500721156,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.018784634169249557,
+    0.9812153658307504
+   ],
+   "raw_expert": [
+    0.512,
+    0.488
+   ],
+   "cat_literal": [
+    0.641025641025641,
+    0.358974358974359
+   ],
+   "cat_expert": [
+    0.8,
+    0.2
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q16",
+   "question": "Conversion rate by region",
+   "candidates": 6,
+   "distinct_answers": 4,
+   "eie_raw": 1.792481250360578,
+   "eie_raw_definitional": 1.792481250360578,
+   "eie_raw_structural": -0.0,
+   "eie_catalog": -0.0,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.7142857142857143,
+    0.28571428571428575
+   ],
+   "raw_expert": [
+    0.8,
+    0.19999999999999998
+   ],
+   "cat_literal": [
+    1.0,
+    0.0
+   ],
+   "cat_expert": [
+    1.0,
+    0.0
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "qid": "Q17",
+   "question": "Net revenue by region",
+   "candidates": 36,
+   "distinct_answers": 33,
+   "eie_raw": 5.003258334775645,
+   "eie_raw_definitional": 4.169925001442312,
+   "eie_raw_structural": 1.0,
+   "eie_catalog": 1.584962500721156,
+   "eie_contract": 0.0,
+   "contract_matches_gold": true,
+   "raw_literal": [
+    0.013417595835178254,
+    0.9865824041648218
+   ],
+   "raw_expert": [
+    0.4096,
+    0.5904
+   ],
+   "cat_literal": [
+    0.641025641025641,
+    0.358974358974359
+   ],
+   "cat_expert": [
+    0.8,
+    0.2
+   ],
+   "contract": [
+    1.0,
+    0.0
+   ]
+  }
+ ],
+ "h1": {
+  "raw": {
+   "mean": 3.607,
+   "ci95": [
+    3.141,
+    4.029
+   ]
+  },
+  "catalog": {
+   "mean": 0.726,
+   "ci95": [
+    0.388,
+    1.08
+   ]
+  },
+  "contract": 0.0,
+  "distinct_answers_raw": {
+   "mean": 14.9,
+   "min": 3,
+   "max": 33
+  },
+  "candidates_raw": 295,
+  "raw_gt_catalog": "17/17",
+  "catalog_gt_contract": "9/17",
+  "wilcoxon_raw_vs_catalog_p": 0.00014254363877677124,
+  "wilcoxon_catalog_vs_contract_p": 0.002943990679779778,
+  "definitional_only_bits": 3.2,
+  "structural_only_bits": 0.59,
+  "structural_matters_in": 9,
+  "gold_validation": "17/17"
+ },
+ "priors": {
+  "raw_literal": {
+   "p_correct": {
+    "mean": 0.116,
+    "ci95": [
+     0.029,
+     0.235
+    ]
+   },
+   "silent_error": {
+    "mean": 0.884,
+    "ci95": [
+     0.764,
+     0.971
+    ]
+   }
+  },
+  "raw_expert": {
+   "p_correct": {
+    "mean": 0.505,
+    "ci95": [
+     0.422,
+     0.581
+    ]
+   },
+   "silent_error": {
+    "mean": 0.495,
+    "ci95": [
+     0.419,
+     0.578
+    ]
+   }
+  },
+  "cat_literal": {
+   "p_correct": {
+    "mean": 0.814,
+    "ci95": [
+     0.73,
+     0.899
+    ]
+   },
+   "silent_error": {
+    "mean": 0.144,
+    "ci95": [
+     0.063,
+     0.228
+    ]
+   }
+  },
+  "cat_expert": {
+   "p_correct": {
+    "mean": 0.894,
+    "ci95": [
+     0.847,
+     0.941
+    ]
+   },
+   "silent_error": {
+    "mean": 0.082,
+    "ci95": [
+     0.035,
+     0.129
+    ]
+   }
+  },
+  "contract": {
+   "p_correct": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "silent_error": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "h2": {
+  "candidates": 295,
+  "wrong": 274,
+  "flagged_ill_typed": 84,
+  "flagged_and_wrong": 84,
+  "false_positives": 0,
+  "share_of_wrong_caught": 0.307,
+  "ill_typed_median_rel_error": 0.642,
+  "ill_typed_p90_rel_error": 2.977,
+  "well_typed_wrong_median_rel_error": 0.082
+ },
+ "warehouse": {
+  "customers": 20000,
+  "products": 400,
+  "orders": 120000,
+  "order_lines": 335267,
+  "returns": 13418,
+  "sessions": 400000,
+  "customer_campaigns": 10969
+ },
+ "environment": {
+  "python": "3.13.18",
+  "sqlite": "3.53.1",
+  "seed": 20261218
+ }
+}

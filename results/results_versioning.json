@@ -1,0 +1,167 @@
+{
+ "mutations": [
+  {
+   "id": "M1",
+   "mutation": "Revenue includes tax",
+   "kind": "Logic",
+   "metric": "revenue",
+   "shape_check": false,
+   "fingerprint": true,
+   "probes_changed": 1.0,
+   "probes": 64,
+   "bump": "Major"
+  },
+  {
+   "id": "M2",
+   "mutation": "Revenue on completed orders only",
+   "kind": "Filter",
+   "metric": "revenue",
+   "shape_check": false,
+   "fingerprint": true,
+   "probes_changed": 1.0,
+   "probes": 64,
+   "bump": "Major"
+  },
+  {
+   "id": "M3",
+   "mutation": "Revenue recognized at ship date",
+   "kind": "Time role",
+   "metric": "revenue",
+   "shape_check": false,
+   "fingerprint": true,
+   "probes_changed": 1.0,
+   "probes": 64,
+   "bump": "Major"
+  },
+  {
+   "id": "M4",
+   "mutation": "Active window 30 to 28 days",
+   "kind": "Window",
+   "metric": "active_customers_30d",
+   "shape_check": false,
+   "fingerprint": true,
+   "probes_changed": 1.0,
+   "probes": 64,
+   "bump": "Major"
+  },
+  {
+   "id": "M5",
+   "mutation": "AOV computed at line grain",
+   "kind": "Grain",
+   "metric": "aov",
+   "shape_check": false,
+   "fingerprint": true,
+   "probes_changed": 1.0,
+   "probes": 64,
+   "bump": "Major"
+  },
+  {
+   "id": "M6",
+   "mutation": "Column renamed revenue_usd",
+   "kind": "Shape only",
+   "metric": "revenue",
+   "shape_check": true,
+   "fingerprint": false,
+   "probes_changed": 0.0,
+   "probes": 64,
+   "bump": "Major"
+  },
+  {
+   "id": "M7",
+   "mutation": "Revenue rounded to integer",
+   "kind": "Type",
+   "metric": "revenue",
+   "shape_check": true,
+   "fingerprint": true,
+   "probes_changed": 1.0,
+   "probes": 64,
+   "bump": "Major"
+  },
+  {
+   "id": "M8",
+   "mutation": "CASE instead of WHERE",
+   "kind": "Equivalent",
+   "metric": "revenue",
+   "shape_check": false,
+   "fingerprint": false,
+   "probes_changed": 0.0,
+   "probes": 64,
+   "bump": "Patch"
+  },
+  {
+   "id": "M9",
+   "mutation": "COUNT(*) instead of COUNT DISTINCT",
+   "kind": "'Equivalent'",
+   "metric": "orders",
+   "shape_check": false,
+   "fingerprint": true,
+   "probes_changed": 0.25,
+   "probes": 64,
+   "bump": "Major"
+  },
+  {
+   "id": "M10",
+   "mutation": "Refunds recognized at order date",
+   "kind": "Time role",
+   "metric": "refunds",
+   "shape_check": false,
+   "fingerprint": true,
+   "probes_changed": 1.0,
+   "probes": 64,
+   "bump": "Major"
+  },
+  {
+   "id": "M11",
+   "mutation": "Exclude 5 test accounts",
+   "kind": "Subtle filter",
+   "metric": "revenue",
+   "shape_check": false,
+   "fingerprint": true,
+   "probes_changed": 0.875,
+   "probes": 64,
+   "bump": "Major"
+  },
+  {
+   "id": "M12",
+   "mutation": "Exclude 1 test account",
+   "kind": "Subtle filter",
+   "metric": "revenue",
+   "shape_check": false,
+   "fingerprint": true,
+   "probes_changed": 0.875,
+   "probes": 64,
+   "bump": "Major"
+  }
+ ],
+ "detection_curve": {
+  "M9": {
+   "1": 0.274,
+   "2": 0.433,
+   "4": 0.707,
+   "8": 0.918,
+   "16": 0.996,
+   "32": 1.0
+  },
+  "M11": {
+   "1": 0.8705,
+   "2": 0.9895,
+   "4": 0.9995,
+   "8": 1.0,
+   "16": 1.0,
+   "32": 1.0
+  },
+  "M12": {
+   "1": 0.8765,
+   "2": 0.9865,
+   "4": 0.9995,
+   "8": 1.0,
+   "16": 1.0,
+   "32": 1.0
+  }
+ },
+ "breaking": 11,
+ "shape_detected": 2,
+ "fingerprint_detected": 10,
+ "union_detected": 11,
+ "false_alarms_on_equivalent": 0
+}
